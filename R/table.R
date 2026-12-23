@@ -7,6 +7,10 @@ knit_print.matrix = function(x, options, ...) {
 }
 #' @export
 knit_print.data.frame = knit_print.matrix
+#' @export
+knit_print.grouped_df = knit_print.matrix
+#' @export
+knit_print.rowwise_df = knit_print.matrix
 
 #' @export
 knit_print.table = function(x, options, ...) {

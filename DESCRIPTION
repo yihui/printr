@@ -14,7 +14,8 @@ Imports:
     knitr (>= 1.31)
 Suggests:
     tools,
-    rmarkdown
+    rmarkdown,
+    testthat
 License: GPL
 URL: https://yihui.org/printr/
 BugReports: https://github.com/yihui/printr/issues
